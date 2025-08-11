@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Secret to Waking Up Refreshed and Pain-Free</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.7;
+            color: #4A5568;
+            background-color: #F7FAFC;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 850px;
+            margin: auto;
+            background: #FFFFFF;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        .header {
+            background: #4C51BF;
+            color: #FFFFFF;
+            padding: 25px 30px;
+            text-align: center;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 2.2em;
+            font-weight: 700;
+            letter-spacing: -1px;
+        }
+        .header p {
+            margin: 10px 0 0;
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+        .content {
+            padding: 30px;
+        }
+        .content h2 {
+            font-size: 1.8em;
+            color: #2D3748;
+            border-bottom: 3px solid #E2E8F0;
+            padding-bottom: 10px;
+            margin-top: 20px;
+            margin-bottom: 20px;
+        }
+        .intro-text {
+            font-size: 1.1em;
+            color: #2D3748;
+            font-weight: 500;
+        }
+        .problem-box {
+            background: #FFF5F5;
+            border-left: 5px solid #E53E3E;
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        .problem-box strong {
+            color: #C53030;
+        }
+        .solution-box {
+            background: #F0FFF4;
+            border-left: 5px solid #38A169;
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        .solution-box strong {
+            color: #2F855A;
+        }
+        .features-list {
+            list-style-type: none;
+            padding: 0;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+        .features-list li {
+            background: #EDF2F7;
+            padding: 15px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+        }
+        .features-list li::before {
+            content: '✓';
+            color: #4C51BF;
+            font-size: 1.5em;
+            font-weight: bold;
+            margin-right: 15px;
+        }
+        .cta-button {
+            display: block;
+            width: 90%;
+            margin: 40px auto;
+            padding: 20px;
+            background: #DD6B20;
+            color: #FFFFFF;
+            text-align: center;
+            font-size: 1.6em;
+            font-weight: 700;
+            text-decoration: none;
+            border-radius: 12px;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(221, 107, 32, 0.4);
+        }
+        .cta-button:hover {
+            background: #C05621;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(221, 107, 32, 0.5);
+        }
+        .testimonial {
+            border-top: 1px solid #E2E8F0;
+            border-bottom: 1px solid #E2E8F0;
+            padding: 20px;
+            margin-top: 30px;
+            background-color: #fdfdfd;
+        }
+        .testimonial p {
+            font-style: italic;
+            color: #4A5568;
+        }
+        .testimonial .author {
+            text-align: right;
+            font-weight: bold;
+            color: #4C51BF;
+        }
+        .warning {
+            text-align: center;
+            color: #E53E3E;
+            font-weight: bold;
+            margin-top: 20px;
+            background-color: #FED7D7;
+            padding: 10px;
+            border-radius: 8px;
+        }
+        .footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 0.85em;
+            color: #A0AEC0;
+        }
+
+        /* Gemini Feature Styles */
+        .gemini-feature {
+            background: #faf5ff;
+            border: 2px solid #9f7aea;
+            border-radius: 12px;
+            padding: 25px;
+            margin: 40px 0;
+            text-align: center;
+        }
+        .gemini-feature h2 {
+            color: #6b46c1;
+            border: none;
+        }
+        .gemini-feature textarea {
+            width: 95%;
+            height: 100px;
+            padding: 10px;
+            border-radius: 8px;
+            border: 1px solid #E2E8F0;
+            font-family: inherit;
+            font-size: 1em;
+            margin-top: 10px;
+        }
+        .gemini-button {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 12px 25px;
+            background: #805ad5;
+            color: #FFFFFF;
+            font-size: 1.1em;
+            font-weight: 600;
+            text-decoration: none;
+            border-radius: 8px;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+        .gemini-button:hover {
+            background: #6b46c1;
+        }
+        #dream-result {
+            text-align: left;
+            margin-top: 20px;
+            padding: 15px;
+            background: #fff;
+            border-radius: 8px;
+            border: 1px solid #E2E8F0;
+            min-height: 50px;
+            white-space: pre-wrap;
+        }
+        .loader {
+            border: 4px solid #f3f3f3;
+            border-radius: 50%;
+            border-top: 4px solid #805ad5;
+            width: 30px;
+            height: 30px;
+            animation: spin 1s linear infinite;
+            margin: 20px auto;
+            display: none; /* Hidden by default */
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+
+        @media (max-width: 600px) {
+            .features-list {
+                grid-template-columns: 1fr;
+            }
+            .header h1 {
+                font-size: 1.8em;
+            }
+            .content {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">
+            <h1>Tired of Waking Up Tired? This Revolutionary Pillow is Changing Everything.</h1>
+            <p>Discover how thousands are finally getting deep, restorative sleep and waking up pain-free.</p>
+        </div>
+
+        <div class="content">
+            <p class="intro-text"><strong>(HEALTH & WELLNESS DISCOVERY)</strong> - If you suffer from restless nights, snoring, or wake up with a stiff neck and shoulders, you're not alone. For decades, we've been told that any old pillow will do. But groundbreaking research shows that 9 out of 10 people are using a pillow that actively harms their sleep quality and posture.</p>
+
+            <div class="problem-box">
+                <p><strong>The Hidden Problem:</strong> Standard pillows fail to provide proper support, forcing your neck and spine into unnatural positions. This leads to tossing and turning, interrupted sleep cycles, snoring, and chronic morning pain that can ruin your entire day.</p>
+            </div>
+
+            <h2>The Derila Difference: Engineered for Perfect Sleep</h2>
+
+            <p>Frustrated by the lack of effective solutions, a team of sleep experts and ergonomists developed the <strong>Derila Memory Foam Pillow</strong>. It's not just another pillow; it's a scientifically-designed sleep system created to provide perfect support for your head, neck, and shoulders, regardless of your sleeping position.</p>
+
+            <div class="solution-box">
+                <p><strong>The Breakthrough Solution:</strong> Derila uses advanced memory foam that contours to your unique shape, cradling your neck and promoting natural spinal alignment. This reduces pressure points, helps to open airways (reducing snoring), and allows you to fall into a deeper, more restorative sleep.</p>
+            </div>
+
+            <!-- Gemini API Feature Section -->
+            <div class="gemini-feature">
+                <h2>✨ Unlock the Secrets of Your Dreams</h2>
+                <p>Deep, restorative sleep leads to vivid dreams. Describe a recent dream below and our AI will help you uncover its meaning.</p>
+                <textarea id="dream-input" placeholder="e.g., I was flying over a city..."></textarea>
+                <button id="interpret-button" class="gemini-button">Interpret My Dream</button>
+                <div id="loader" class="loader"></div>
+                <div id="dream-result">Your interpretation will appear here...</div>
+            </div>
+
+
+            <h2>Key Features & Benefits:</h2>
+            <ul class="features-list">
+                <li>Ergonomic Butterfly Design</li>
+                <li>Supports All Sleep Positions</li>
+                <li>Reduces Snoring & Stiffness</li>
+                <li>Advanced Support Memory Foam</li>
+                <li>Promotes Deep, Uninterrupted Sleep</li>
+                <li>Wake Up Feeling Energized</li>
+            </ul>
+
+            <a href="https://f40303.hytiuhoujsx.cc/?rid=-7EBNQCgQAAHBMQgYABgEBEREKEQkKEQ1CEQ0SAAF_YWRjb21ibwEx&subacc=Prelander10&utm_source=https://f40303.hytiuhoujsx.cc/?target=-7EBNQCgQAAAdzYgQDTJEABQEBEREKEQkKEQ1CEQ0SAAF_YWRjb21ibwEx" class="cta-button">
+                Check Availability & Claim Your 50% Discount!
+            </a>
+
+            <h2>Don't Just Take Our Word For It:</h2>
+            <div class="testimonial">
+                <p>"I haven't slept this well in years. My chronic neck pain is gone, and my wife says my snoring has almost completely stopped. The Derila pillow is a game-changer. I've already bought one for everyone in my family."</p>
+                <p class="author">- David R., Verified Buyer</p>
+            </div>
+            
+            <div class="testimonial">
+                <p>"As a side-sleeper, I always woke up with shoulder pain. I was skeptical, but the Derila pillow has made a world of difference. It's so supportive yet comfortable. I wake up feeling genuinely refreshed and ready for the day. Worth every penny!"</p>
+                <p class="author">- Sarah M., Verified Buyer</p>
+            </div>
+
+            <p class="warning">UPDATE: Due to overwhelming media attention, Derila pillows are selling out faster than expected. We cannot guarantee stock will be available after today.</p>
+
+            <a href="https://f40303.hytiuhoujsx.cc/?rid=-7EBNQCgQAAHBMQgYABgEBEREKEQkKEQ1CEQ0SAAF_YWRjb21ibwEx&subacc=Prelander10&utm_source=https://f40303.hytiuhoujsx.cc/?target=-7EBNQCgQAAAdzYgQDTJEABQEBEREKEQkKEQ1CEQ0SAAF_YWRjb21ibwEx" class="cta-button">
+                Click Here to Secure Your Derila Pillow Now!
+            </a>
+        </div>
+        
+        <div class="footer">
+            <p>This is an advertisement and not an actual news article, blog, or consumer protection update. The story depicted on this site and the person depicted in the story are not actual news. Rather, this story is based on the results that some people who have used these products have achieved.</p>
+        </div>
+    </div>
+
+    <script>
+        // --- Gemini API Integration for Dream Interpreter ---
+
+        const interpretButton = document.getElementById('interpret-button');
+        const dreamInput = document.getElementById('dream-input');
+        const dreamResult = document.getElementById('dream-result');
+        const loader = document.getElementById('loader');
+
+        interpretButton.addEventListener('click', async () => {
+            const dreamDescription = dreamInput.value;
+            if (!dreamDescription.trim()) {
+                dreamResult.textContent = "Please describe your dream first.";
+                return;
+            }
+
+            // Show loader and hide previous result
+            loader.style.display = 'block';
+            dreamResult.style.display = 'none';
+            interpretButton.disabled = true;
+
+            // Prepare the prompt for the Gemini API
+            const prompt = `
+                You are a positive and insightful dream interpreter. A user who is interested in getting better sleep with a Derila pillow has described a dream.
+                Provide a brief, encouraging, and insightful interpretation of the following dream.
+                Connect the interpretation to the benefits of achieving deep, restorative sleep.
+                Keep the tone light, positive, and inspiring. Do not give any medical or psychological advice.
+
+                Dream: "${dreamDescription}"
+
+                Interpretation:
+            `;
+
+            try {
+                // This is a placeholder for the actual API call.
+                // In a real environment, you would make a fetch request to the Gemini API endpoint.
+                const apiKey = ""; // API key is handled by the environment
+                const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-05-20:generateContent?key=${apiKey}`;
+
+                const payload = {
+                    contents: [{
+                        parts: [{
+                            text: prompt
+                        }]
+                    }]
+                };
+
+                const response = await fetch(apiUrl, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify(payload)
+                });
+
+                if (!response.ok) {
+                    throw new Error(`API request failed with status ${response.status}`);
+                }
+
+                const result = await response.json();
+                
+                if (result.candidates && result.candidates.length > 0 && result.candidates[0].content && result.candidates[0].content.parts && result.candidates[0].content.parts.length > 0) {
+                    const interpretation = result.candidates[0].content.parts[0].text;
+                    dreamResult.textContent = interpretation.trim();
+                } else {
+                    dreamResult.textContent = "Sorry, I couldn't generate an interpretation at this moment. Please try again later.";
+                }
+
+            } catch (error) {
+                console.error("Error calling Gemini API:", error);
+                dreamResult.textContent = "There was an error processing your request. Please check your connection and try again.";
+            } finally {
+                // Hide loader and show result
+                loader.style.display = 'none';
+                dreamResult.style.display = 'block';
+                interpretButton.disabled = false;
+            }
+        });
+    </script>
+
+</body>
+</html>
